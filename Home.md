@@ -20,9 +20,9 @@ Once a player's turn has arrived, their bases get their troop bonuses, and their
 
 In the gamemap, the player can only see an indicator for their enemy teams' troop count in their bases (indicated by 1 as weak, 2 as medium strength, and 3 as strong). 
 
-The AI then has to generate a move to be made by each base. Each base only gets to make one move. The moves consist of a from base (which must be owned by the player), a to base (which must be connected to the from base), and a move type. The move types are; attack, support, send. 
+The AI then has to generate a move to be made by each base. Each base only gets to make one move. The moves consist of a from base (which must be owned by the player), a to base (which must be connected to the from base), number of troops envolved in the move, and a move type. The move types are; attack, support, send. 
 
-**Attack** basically sends the troops to the destination base with the goal to overcome it's troops. If successful, the base will be owned by the attacker. If the attacker's attack strength and the defender's defense strength cancel each other out, the base becomes nutral. 
+**Attack** basically sends the troops to the destination base with the goal to overcome it's troops. If successful, the base will be owned by the attacker. If the attacker's attack strength and the defender's defense strength cancel each other out, the base becomes nutral. On the event that the attacker is victorious, the number of the map's conquer bonus will be added to the player's ne base.
 
 **Support** will send the troops to be added to the destinations troop count.
 
