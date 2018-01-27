@@ -14,6 +14,6 @@ To create your own AI to play in the game, you can use one of the languages belo
 4. compile your code using: `make run` or compiler of choice.
 5. move your folder to the AIs directory in the project folder so it can be recognized by the server.
 
-**ATTENTION:**  The Project uses [this](https://github.com/nlohmann/json) library for presenting the data.
+**ATTENTION:**  The C++ Project uses [this](https://github.com/nlohmann/json) library for presenting the data.
 
 Feel free to add your own files and packages to the folder, but do not change the default files other than 'ai' file so it can function properly.
