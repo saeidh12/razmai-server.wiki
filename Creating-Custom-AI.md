@@ -1,14 +1,14 @@
 To create your own AI to play in the game, you can use one of the languages below.
 
 ## Python3
-1. copy the python3 folder in baseAI directory in the project ([https://github.com/saeidh12/razmai-server/tree/master/baseAI/python3](link here))
+1. copy the python3 folder in baseAI directory in the project [link here](https://github.com/saeidh12/razmai-server/tree/master/baseAI/python3)
 2. rename the folder to the name you want to give your AI
 3. edit the `commander` function in the ai.py file. This is the function that will be run by the server that expects to generate your moves.
 4. move your folder to the AIs directory in the project folder so it can be recognized by the server.
 
 
 ## C++
-1. copy the cpp folder in baseAI directory in the project ([https://github.com/saeidh12/razmai-server/tree/master/baseAI/cpp](link here))
+1. copy the cpp folder in baseAI directory in the project [link here](https://github.com/saeidh12/razmai-server/tree/master/baseAI/cpp)
 2. rename the folder to the name you want to give your AI
 3. edit the `commander` function in the ai.hpp file. This is the function that will be run by the server that expects to generate your moves.
 4. compile your code using: `make run` or compiler of choice.
