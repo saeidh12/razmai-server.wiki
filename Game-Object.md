@@ -1,7 +1,7 @@
 ## Game
 The game object is essentially the object that represents the game. It's properties are:
 
-**Map:gamemap.MapGraph** This as the name suggests is the reference to the object of the mapgraph.
+**Turns:[]gamemap.MapGraph** This as the name suggests is a list of mapgraphs each being a turn in the game and the last one being the most recent turn.
 
 **Players:[]Player** This is a list of the players which are playing the game.
 
@@ -10,7 +10,7 @@ The game object is essentially the object that represents the game. It's propert
 **Time_limit:float64** (not supported yet)
 
 
-## Map
+## MapGraph
 The map is the object that holds the specifications of the playing ground including:
 
 **Number_of_players:int**  This property tells you the number of players the map supports.
